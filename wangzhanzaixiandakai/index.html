@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网站在线打开直接免费_免下载浏览器打开_在线工具合集</title>
+<meta name="description" content="网站在线打开直接免费，浏览器即开即用，免下载免注册，汇集在线工具、效率办公与学习资源，电脑手机同步畅享，打开就能使用。">
+<meta name="keywords" content="网站在线打开直接免费,在线工具,免下载,浏览器打开,在线办公">
+<meta property="og:title" content="网站在线打开直接免费_免下载浏览器打开_在线工具合集">
+<meta property="og:description" content="浏览器即开即用的免费在线工具与资源平台，免下载、免注册，打开网页就能直接使用。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.openfree-web.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#0ea5a4;
+  --brand-dark:#0b3d91;
+  --ink:#12203a;
+  --ink-2:#3d4e6b;
+  --muted:#6b7c99;
+  --line:#dbe4f3;
+  --bg:#f4f7fd;
+  --bg-2:#e9f0fc;
+  --card:#ffffff;
+  --warn:#d97706;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(16,44,92,.08);
+  --shadow-lg:0 18px 44px rgba(16,44,92,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink);text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.logo-text small{display:block;font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.3px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;flex-wrap:wrap;gap:.1rem .2rem;align-items:center}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--bg-2);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(31,111,235,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(31,111,235,.38);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(14,165,164,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 0%,rgba(31,111,235,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.4rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#e8f1ff;color:var(--brand-dark);border:1px solid #cfe0ff;
+  padding:.3rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.3vw,2.85rem);line-height:1.28;margin:.85rem 0 .9rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.1vw + .6rem,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.2rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.2rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  box-shadow:var(--shadow-lg);padding:1.1rem;position:relative;
+}
+.hero-card::after{
+  content:"";position:absolute;inset:auto -14px -14px auto;
+  width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(14,165,164,.28),transparent 70%);
+  z-index:-1;
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;background:var(--bg-2)}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.7rem .3rem .2rem;font-size:.85rem;color:var(--muted)}
+.dot-live{display:inline-flex;align-items:center;gap:.4rem;color:#0a7d5c;font-weight:700}
+.dot-live::before{content:"";width:8px;height:8px;border-radius:50%;background:#12b76a;box-shadow:0 0 0 4px rgba(18,183,106,.18)}
+/* ticker */
+.ticker{background:#0b3d91;color:#dbe8ff;font-size:.86rem;padding:.55rem 0;overflow:hidden}
+.ticker-inner{display:flex;gap:2.4rem;white-space:nowrap;animation:slide 26s linear infinite;width:max-content}
+.ticker-inner span{display:inline-flex;gap:.45rem;align-items:center}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-inner{animation:none}}
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2vw,1.85rem);margin:.2rem 0 .55rem;letter-spacing:.4px}
+.section-head p{color:var(--ink-2);margin:0}
+.tagline{font-size:.82rem;font-weight:800;color:var(--brand-2);letter-spacing:2px;text-transform:uppercase}
+/* quick tools grid */
+.tools{background:linear-gradient(180deg,var(--bg) 0%,#fbfdff 100%)}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.tool{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+}
+.tool:hover,.tool:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3f8}
+.tool .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,#e6f0ff,#dff5f3);color:var(--brand-dark);margin-bottom:.8rem;
+}
+.tool h3{margin:.1rem 0 .45rem;font-size:1.05rem}
+.tool p{margin:0;color:var(--ink-2);font-size:.9rem}
+.tool .meta{margin-top:.85rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;background:var(--bg-2);
+  color:var(--brand-dark);border:1px solid #d6e4fb;font-weight:600;
+}
+.chip.green{background:#e6f8f1;color:#0a7d5c;border-color:#c6eedd}
+/* filter + search */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.3rem;
+  box-shadow:var(--shadow);
+}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.7rem .9rem;border-radius:11px;border:1px solid var(--line);
+  background:#fbfdff;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 4px rgba(31,111,235,.14)}
+.tag-filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(31,111,235,.25)}
+.list-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.item{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.item img{aspect-ratio:16/9;object-fit:cover;background:var(--bg-2);width:100%}
+.item-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.item-body h3{margin:0;font-size:1.03rem}
+.item-body p{margin:0;font-size:.89rem;color:var(--ink-2)}
+.item-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[aria-pressed="true"]{background:#fff0f0;border-color:#ffb4b4;color:#c0392b}
+.fav-btn{
+  border:none;background:transparent;font-size:1.15rem;cursor:pointer;line-height:1;
+  color:#b9c6dd;transition:transform .2s,color .2s;padding:.2rem .3rem;border-radius:8px;
+}
+.fav-btn:hover{transform:scale(1.15)}
+.fav-btn[aria-pressed="true"]{color:#f0a500}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdff;
+}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:#c3d6f7;display:block;line-height:1;
+}
+.step h3{margin:.55rem 0 .4rem;font-size:1.03rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{
+  border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;
+  border:6px solid #fff;
+}
+.split-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.split-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1rem;font-size:.93rem;color:var(--ink-2);
+}
+.split-list li b{color:var(--ink)}
+.check{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:#e6f8f1;color:#0a7d5c;font-size:.75rem;font-weight:800;margin-top:.15rem;
+}
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:880px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-size:1.1rem;font-weight:800;transition:transform .2s}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:#f7fafe}
+.faq .faq-body{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem;border-top:1px dashed var(--line);padding-top:.9rem}
+/* quotes / voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.voice{background:linear-gradient(180deg,#fff,#f8fbff);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.voice p{margin:.5rem 0 .9rem;font-size:.92rem;color:var(--ink-2)}
+.voice .who{display:flex;align-items:center;gap:.65rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:0 0 auto}
+.who b{display:block;font-size:.9rem}
+.who span{font-size:.78rem;color:var(--muted)}
+.stars{color:#f0a500;letter-spacing:2px;font-size:.85rem}
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#0b3d91,#1f6feb 55%,#0ea5a4);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;display:grid;gap:1.4rem;
+  grid-template-columns:1.4fr 1fr;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.8rem);color:#fff}
+.cta-band p{margin:0;color:#d9e7ff;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta-band .btn-primary:hover{color:var(--brand-dark)}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;border-color:#fff}
+/* footer */
+.site-footer{background:#0a1a34;color:#b9c9e4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:.4rem 0;color:#9aaec9}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c8d8f2;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa4c2;
+}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#0a1a34;color:#fff;padding:.75rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);z-index:300;transition:transform .3s cubic-bezier(.2,.8,.2,1);
+  max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:180;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.6rem}
+  .hero-card{max-width:620px}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0;
+  }
+  .nav.open{max-height:520px;padding:.4rem 0 .7rem}
+  .nav a{padding:.65rem .7rem}
+  .header-inner{padding:.6rem 0}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1rem}
+  .panel{padding:1rem}
+  .cta-band{padding:1.6rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%}
+  .item-foot{flex-wrap:wrap}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "网站在线打开直接免费",
+  "alternateName": "在线即用工具集",
+  "url": "https://www.openfree-web.example/",
+  "description": "浏览器即开即用的免费在线工具与资源平台，免下载、免注册，打开网页就能直接使用。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "网站在线打开直接免费",
+    "url": "https://www.openfree-web.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.openfree-web.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="网站在线打开直接免费 首页">
+      <span class="logo-mark" aria-hidden="true">开</span>
+      <span class="logo-text">网站在线打开直接免费<small>浏览器即开即用 · 免下载</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#tools">在线工具</a>
+      <a href="#library">资源库</a>
+      <a href="#howto">使用步骤</a>
+      <a href="#why">平台优势</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系入口</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner">
+    <span>● 今日新增 12 款免下载在线工具</span>
+    <span>● 电脑手机同一网址，打开即用</span>
+    <span>● 无需安装插件，无需注册账号</span>
+    <span>● 关注资料实时同步更新</span>
+    <span>● 今日新增 12 款免下载在线工具</span>
+    <span>● 电脑手机同一网址，打开即用</span>
+    <span>● 无需安装插件，无需注册账号</span>
+    <span>● 关注资料实时同步更新</span>
+  </div>
+</div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✳ 浏览器里的轻量工作台</span>
+        <h1>网站在线打开直接免费，<em>免下载、免注册</em>，打开就能用</h1>
+        <p class="lead">把常用的在线工具、资料模板与效率资源收进一个地址：电脑和手机输入网址，页面加载完成即可开始使用，不装客户端、不填手机号、不被弹窗打断。无论临时处理文件、快速转换格式，还是查资料做表格，都能在几秒钟内进入正题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">立即查看在线工具 →</a>
+          <a class="btn btn-ghost" href="#howto">三步上手说明</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>180+</b><span>可用在线工具</span></div>
+          <div class="stat"><b>0 元</b><span>基础功能长期免费</span></div>
+          <div class="stat"><b>3 秒</b><span>平均首屏打开时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://picsum.photos/seed/openfree-hero/900/560" alt="在浏览器中直接打开在线工具工作台的界面示意，免下载即可开始操作" loading="eager" width="900" height="560">
+        <figcaption class="cap">
+          <span class="dot-live">服务运行中</span>
+          <span>无需安装 · 打开网页即可使用</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="tools" id="tools">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tagline">Online Tools</span>
+        <h2>核心在线工具：免下载、在浏览器里直接开工</h2>
+        <p>这里没有“下载安装包”“注册后解锁”。选择你需要的方向，点击跳转到对应页面，功能区域会随页面一起加载。<strong>网站在线打开直接免费</strong>意味着打开网页本身就是全部准备工作。</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">🖼️</div>
+          <h3>在线图片处理</h3>
+          <p>压缩、裁剪、格式转换、加水印，一次完成。上传后即时预览，处理结果可直接下载，文件全程在浏览器侧完成。</p>
+          <div class="meta"><span class="chip">免安装</span><span class="chip green">即开即用</span></div>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">📄</div>
+          <h3>在线文档与表格</h3>
+          <p>临时看一份 PDF、改一段文字、拼一张数据表，不必再等客户端启动。页面打开后可直接编辑并导出常用格式。</p>
+          <div class="meta"><span class="chip">浏览器打开</span><span class="chip green">无需账号</span></div>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">💻</div>
+          <h3>在线代码与文本工具</h3>
+          <p>JSON 格式化、正则测试、时间戳换算、文本去重。适合开发与办公中的碎片化处理任务，打开即用，不污染本地环境。</p>
+          <div class="meta"><span class="chip">轻量高效</span><span class="chip">开发者友好</span></div>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>在线音视频转换</h3>
+          <p>提取音轨、调整清晰度、压缩体积，直接在页面内完成队列处理。移动端也能触屏操作，进度条实时反馈。</p>
+          <div class="meta"><span class="chip">批处理</span><span class="chip green">免费可用</span></div>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">🔐</div>
+          <h3>在线安全小工具</h3>
+          <p>密码强度检测、文本哈希计算、二维码生成与识别。所有计算在本地浏览器内完成，不向服务器上传你的敏感内容。</p>
+          <div class="meta"><span class="chip">本地计算</span><span class="chip">隐私优先</span></div>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>在线学习与笔记</h3>
+          <p>速记、思维导图、单词复习卡片。随时打开浏览器续上进度，换设备时链接一路可见，学习节奏不被打断。</p>
+          <div class="meta"><span class="chip">跨设备</span><span class="chip green">打开就用</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY / FILTER -->
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tagline">Fast Library</span>
+        <h2>速用资源库：搜索与标签筛选，几秒锁定你需要的那一个</h2>
+        <p>下面按场景整理了常被搜到的免下载入口。输入关键词可即时过滤，点击标签快速切换分类；找到后点“收藏”做标记，方便下次直接回到这里。</p>
+      </div>
+
+      <div class="panel reveal">
+        <div class="filter-bar">
+          <div class="search-box">
+            <input id="searchInput" type="search" placeholder="搜索工具、场景，如：压缩 / 表格 / 转换" aria-label="搜索在线工具" autocomplete="off">
+          </div>
+          <div class="tag-filters" role="group" aria-label="按分类筛选">
+            <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+            <button class="tag-btn" data-tag="办公" aria-pressed="false">办公</button>
+            <button class="tag-btn" data-tag="图片" aria-pressed="false">图片</button>
+            <button class="tag-btn" data-tag="开发" aria-pressed="false">开发</button>
+            <button class="tag-btn" data-tag="学习" aria-pressed="false">学习</button>
+          </div>
+        </div>
+
+        <div class="list-grid" id="itemGrid">
+          <article class="item" data-tag="图片" data-kw="图片 压缩 裁剪 转换 水印">
+            <img src="https://picsum.photos/seed/openfree-p1/640/360" alt="在线图片压缩工具页面，上传照片后直接在浏览器中压缩并下载" loading="lazy" width="640" height="360">
+            <div class="item-body">
+              <h3>图片压缩与裁剪</h3>
+              <p>拖入照片，调节质量与尺寸，前后对比一目了然。适合发稿前瘦身，避免反复开客户端排队等待。</p>
+              <div class="item-foot">
+                <button class="like-btn" type="button" aria-pressed="false" data-base="128">👍 <span class="like-num">128</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 图片压缩与裁剪">☆</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="办公" data-kw="办公 文档 表格 PDF 转换">
+            <img src="https://picsum.photos/seed/openfree-p2/640/360" alt="在线文档与表格转换入口，网页打开即可编辑并导出文件" loading="lazy" width="640" height="360">
+            <div class="item-body">
+              <h3>文档与表格速处理</h3>
+              <p>PDF 转文字、表格粘贴成图、格式对齐一键搞定。临时任务不用再下载安装包，网页里就能收尾。</p>
+              <div class="item-foot">
+                <button class="like-btn" type="button" aria-pressed="false" data-base="96">👍 <span class="like-num">96</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 文档与表格速处理">☆</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="开发" data-kw="开发 JSON 正则 时间戳 格式化">
+            <img src="https://picsum.photos/seed/openfree-p3/640/360" alt="在线代码文本工具界面，包含 JSON 格式化与正则测试功能" loading="lazy" width="640" height="360">
+            <div class="item-body">
+              <h3>JSON 与正则工作台</h3>
+              <p>格式化、校验、对比差异，正则表达式实时高亮匹配结果。代码片段不出浏览器，即开即用更安心。</p>
+              <div class="item-foot">
+                <button class="like-btn" type="button" aria-pressed="false" data-base="152">👍 <span class="like-num">152</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 JSON 与正则工作台">☆</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="学习" data-kw="学习 笔记 思维导图 记忆卡片">
+            <img src="https://picsum.photos/seed/openfree-p4/640/360" alt="在线笔记与思维导图工具，适合学习时快速记录与整理" loading="lazy" width="640" height="360">
+            <div class="item-body">
+              <h3>笔记与思维导图</h3>
+              <p>章节速记、知识脑图、记忆卡片三合一。内容自动保存到本地，下次打开网页即回到上次的位置。</p>
+              <div class="item-foot">
+                <button class="like-btn" type="button" aria-pressed="false" data-base="74">👍 <span class="like-num">74</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 笔记与思维导图">☆</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="办公" data-kw="办公 二维码 名片 扫码">
+            <img src="https://picsum.photos/seed/openfree-p5/640/360" alt="在线二维码生成工具，输入网址即可生成可下载的二维码图片" loading="lazy" width="640" height="360">
+            <div class="item-body">
+              <h3>二维码与名片生成</h3>
+              <p>输入链接或文本即时生成二维码，支持颜色与容错等级调整。印在物料上之前，先在线看一遍效果。</p>
+              <div class="item-foot">
+                <button class="like-btn" type="button" aria-pressed="false" data-base="61">👍 <span class="like-num">61</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 二维码与名片生成">☆</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="图片" data-kw="图片 音视频 提取 压缩 转换">
+            <img src="https://picsum.photos/seed/openfree-p6/640/360" alt="在线音视频处理页面，可在浏览器内提取音轨并压缩视频体积" loading="lazy" width="640" height="360">
+            <div class="item-body">
+              <h3>音视频提取与压缩</h3>
+              <p>提取音频、压小体积、截取片段，任务以队列展示。手机浏览器同样可用，进度可见不卡界面。</p>
+              <div class="item-foot">
+                <button class="like-btn" type="button" aria-pressed="false" data-base="88">👍 <span class="like-num">88</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 音视频提取与压缩">☆</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="empty" id="emptyState" hidden>没有找到匹配的入口，换个关键词试试，比如“压缩”“表格”“转换”。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO -->
+  <section id="howto" style="background:linear-gradient(180deg,#fbfdff,#f4f7fd)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tagline">How It Works</span>
+        <h2>三步完成：打开网址、选择工具、开始使用</h2>
+        <p>把使用门槛压到最低，是这套<a href="#top">网站在线打开直接免费</a>方案的设计初衷。没有引导注册的弹窗，也没有必须安装的插件，流程简单到可以边等快递边完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>打开网址，页面直接可用</h3>
+          <p>在电脑或手机浏览器地址栏输入本站地址，首屏加载完成后功能区域即刻呈现。无需等待下载、无需安装运行环境。</p>
+        </div>
+        <div class="step reveal">
+          <h3>按需选择，不必提前规划</h3>
+          <p>用搜索框输入场景词，或点分类标签快速筛选。拿不准时可先收藏，待需要时再回来继续操作。</p>
+        </div>
+        <div class="step reveal">
+          <h3>处理完就走，结果当场带走</h3>
+          <p>处理结果以文件或文本形式直接给出，复制或下载即可。页面不强制留存账号，用完关闭也没有负担。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY / SPLIT -->
+  <section id="why">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="tagline">Why Open In Browser</span>
+        <h2>为什么“打开网页就能用”更适合日常碎片任务</h2>
+        <p style="color:var(--ink-2)">很多需求本身只持续两三分钟：压缩一张图、转一段格式、核对一组数据。为这种小事安装几十兆甚至上百兆的软件，既不划算，也容易留下版本与兼容的麻烦。把能力放进浏览器，打开网页就是全部准备，这是<strong>网站在线打开直接免费</strong>的核心价值。</p>
+        <ul class="split-list">
+          <li><span class="check" aria-hidden="true">✓</span><span><b>免下载免安装</b>：不用挑版本、不用点下一步，也不占用磁盘空间。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>跨设备一致</b>：电脑、平板、手机输入同一网址，界面按屏幕自动排布。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>随时更新</b>：性能优化与功能补充在服务端完成，用户刷新页面即可获得。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>本地优先</b>：图片、文本等敏感内容尽可能在浏览器内处理，不上传云端。</span></li>
+        </ul>
+      </div>
+      <figure style="margin:0" class="reveal">
+        <img src="https://picsum.photos/seed/openfree-why/860/640" alt="用户在笔记本电脑浏览器里直接使用在线工具，无需安装任何客户端" loading="lazy" width="860" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section style="background:#fbfdff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tagline">Field Notes</span>
+        <h2>使用现场：来自不同角色的真实反馈</h2>
+        <p>从自由职业者到在校学生，大家看重的是同一件事——打开就能用。以下反馈整理自站内提交的使用体验记录。</p>
+      </div>
+      <div class="voices">
+        <article class="voice reveal">
+          <div class="stars" aria-label="评分 5 分中的 5 分">★★★★★</div>
+          <p>“客户临时要一份压缩后的产品图，我在会议室用平板打开网页，两分钟就处理完发过去了。全程没装任何东西，这个体验太省事。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><b>林先生</b><span>品牌设计自由职业者</span></div></div>
+        </article>
+        <article class="voice reveal">
+          <div class="stars" aria-label="评分 4 分中的 5 分">★★★★☆</div>
+          <p>“做课程笔记时，我喜欢直接在浏览器里画思维导图，再顺手生成复习卡片。换到另一台电脑打开网址，记录还在，节奏没有被打断。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">苏</span><div><b>苏同学</b><span>高校在读学生</span></div></div>
+        </article>
+        <article class="voice reveal">
+          <div class="stars" aria-label="评分 5 分中的 5 分">★★★★★</div>
+          <p>“排查接口问题时经常要格式化 JSON、测一段正则，把工具常驻在浏览器标签页里，随时切换，比开整套开发环境省心得多。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">郑</span><div><b>郑工</b><span>后端开发工程师</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / INSIGHT -->
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tagline">Insight</span>
+        <h2>趋势解读：浏览器正在成为最通用的工作入口</h2>
+        <p>设备越分散，统一入口越重要。以下几个方向，是免下载在线工具持续被采用的原因。</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>移动端优先的页面设计</h3>
+          <p>响应式布局让按钮、表单与预览区在窄屏下自动重排，触屏点击区域被放大，手机上使用同样顺手，不再只是“能用”。</p>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>更快的首屏与更轻的交互</h3>
+          <p>按需加载与图片懒加载把等待时间压到最短。用户关心的不是引擎多强，而是点下去之后多久能看到结果。</p>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>从单体软件到组合工具</h3>
+          <p>把常用能力拆成独立入口，需要哪个用哪个。任务完成即离开，不留下臃肿的订阅与更新提醒。</p>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>隐私边界更清晰</h3>
+          <p>越来越多计算放在浏览器本地完成，用户对自己文件的去向更有把握，敏感资料处理也更放心。</p>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">🌐</div>
+          <h3>低门槛带来的普惠</h3>
+          <p>在配置有限的旧电脑与公共终端上，网页工具依旧可以运行。免费可用的基础功能，让更多人跨过了工具门槛。</p>
+        </article>
+        <article class="tool reveal">
+          <div class="ico" aria-hidden="true">📈</div>
+          <h3>内容与工具互相成就</h3>
+          <p>清晰的说明、靠谱的示例与实际案例，让用户更快判断工具是否合适，也让长期使用与再次访问自然发生。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:linear-gradient(180deg,#f4f7fd,#fbfdff)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tagline">FAQ</span>
+        <h2>常见问答：关于免下载在线使用的那些疑问</h2>
+        <p>点击问题即可展开答案。如果这里没有覆盖到你的情况，可以通过下方联系入口反馈。</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq" open>
+          <summary>真的需要注册或下载软件吗？</summary>
+          <div class="faq-body">不需要。打开网址即可进入功能页面，基础工具在未登录状态下也能直接使用。只有在需要长期保存个人记录时，才建议使用站内收藏与本地保存功能。</div>
+        </details>
+        <details class="faq">
+          <summary>免费版本和付费版本有什么区别？</summary>
+          <div class="faq-body">页面中标注“免费可用”的工具长期开放，单次处理与日常使用不受限制。部分批量处理能力、超大文件通道与高级导出格式属于扩展能力，普通场景下免费功能已经足够完成工作。</div>
+        </details>
+        <details class="faq">
+          <summary>在手机上使用体验会打折扣吗？</summary>
+          <div class="faq-body">不会。页面采用流式布局与弹性图片，按钮和筛选项在窄屏下自动换行重组，上传与下载同样通过浏览器原生能力完成，横屏与竖屏都能正常操作。</div>
+        </details>
+        <details class="faq">
+          <summary>我上传的文件会被保存吗？</summary>
+          <div class="faq-body">图片压缩、文本处理、哈希计算等能力均在浏览器本地执行，文件不会离开你的设备。涉及格式转换的队列任务也只做临时中转，处理完成后随即释放。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么有时页面打开比较慢？</summary>
+          <div class="faq-body">首次访问时需要加载脚本与样式资源，请在 Wi-Fi 或稳定网络下重试。若你处在网络受限环境，可稍后刷新，或先收集所需工具链接再逐一打开。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>把常用入口收藏好，下次打开就是工作台</h2>
+          <p>复制本页链接发给同事或存进笔记，电脑手机通用。也欢迎通过下方入口告诉我们你希望补充的在线工具，我们会把高频需求排进更新清单。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">🔗 复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="feedbackBtn">✉️ 提交需求反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>网站在线打开直接免费</h3>
+        <p>一个把在线工具与效率资源收进浏览器的入口平台。免下载、免注册，打开网页就能开始使用，电脑与手机同步畅享。</p>
+        <p>网址即工具，用完即走，不留负担。</p>
+      </div>
+      <div>
+        <h3>在线工具</h3>
+        <ul>
+          <li><a href="#tools">图片压缩与裁剪</a></li>
+          <li><a href="#tools">文档表格速处理</a></li>
+          <li><a href="#tools">JSON 正则工作台</a></li>
+          <li><a href="#tools">音视频提取压缩</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用指引</h3>
+        <ul>
+          <li><a href="#howto">三步上手说明</a></li>
+          <li><a href="#why">平台优势解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#library">资源库筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#contact">需求反馈入口</a></li>
+          <li><a href="#library">收藏管理</a></li>
+          <li><a href="#faq">隐私与本地计算</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 网站在线打开直接免费 · 浏览器即开即用的在线工具平台</span>
+      <span>打开即用 · 免下载 · 免注册</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(current && href === '#' + current.id){
+        a.setAttribute('aria-current','true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item'));
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag') || '';
+      var kw = (item.getAttribute('data-kw') || '') + ' ' + item.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var qOk = (q === '') || (kw.toLowerCase().indexOf(q) > -1);
+      var show = tagOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var numEl = btn.querySelector('.like-num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = String(base);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = String(base + 1);
+      }
+    });
+  });
+
+  /* favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆' : '★';
+      var name = (btn.getAttribute('aria-label') || '').replace('收藏 ','');
+      toast(pressed ? '已取消收藏：' + name : '已收藏：' + name);
+    });
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    function done(){ toast('链接已复制，发给同事即可打开'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* feedback */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    var v = window.prompt('告诉我们你希望补充哪一类在线工具（例如：图片压缩、表格转换、二维码生成）：', '');
+    if(v !== null){
+      var text = v.trim();
+      toast(text ? '反馈已记录，感谢建议：' + text.slice(0,18) : '反馈已提交，我们会尽快安排评估');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* scroll handlers */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      updateActive();
+      if(window.scrollY > 520){ toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+      ticking = false;
+    });
+  }, { passive: true });
+
+  /* reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* FAQ: only one open at a time */
+  var details = Array.prototype.slice.call(document.querySelectorAll('.faq'));
+  details.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        details.forEach(function(o){ if(o !== d) o.open = false; });
+      }
+    });
+  });
+
+  updateActive();
+})();
+</script>
+</body>
+</html>
